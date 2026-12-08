@@ -125,7 +125,24 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+
+
+
+
+
+
+
 <img width="1243" height="893" alt="image" src="https://github.com/user-attachments/assets/021e4a7a-efaa-4947-906a-4757941d90a8" />
+
+
+
+
+
+
+
+
+
+
 
 
 
